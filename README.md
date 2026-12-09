@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-## 🐍 Contribution Snake
-
 <div align="center">
 
 <picture>
