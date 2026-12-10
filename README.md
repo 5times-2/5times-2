@@ -12,20 +12,16 @@
 
 <!-- ==================== SOCIAL LINKS ==================== -->
 
+
+
 <p align="center">
-  <a href="https://5times-2.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-238636?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI0IiByeT0iMTAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjwvc3ZnPg%3D%3D" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ryan-w-a790a52a6/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://tryhackme.com/p/6plus4?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=5679285fe0e3&utm_source=copy&share_date=2026-12-10&sharerId=671a4fa1ead4513784ee5501">
-    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe" />
-  </a>
-  <a href="https://leetcode.com/u/5times2/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
+  <a href="https://5times-2.github.io/"><img src="https://img.shields.io/badge/Portfolio-238636?style=plastic&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI0IiByeT0iMTAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjwvc3ZnPg%3D%3D" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ryan-w-a790a52a6/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://tryhackme.com/p/6plus4"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=plastic&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
+  <a href="https://leetcode.com/u/5times2/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=plastic&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
+
+
 
 
 ---
@@ -52,8 +48,6 @@ Exploring the intersection of AI and security.
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,pytorch,tensorflow,opencv,linux,git,github,aws,docker,raspberrypi,arduino&perline=6" alt="My Skills" />
 </p>
-
-## 03 / Featured Projects
 
 ## 03 / Featured Projects
 
