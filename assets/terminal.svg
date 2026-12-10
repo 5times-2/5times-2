@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="326" viewBox="0 0 760 326" role="img" aria-labelledby="title desc">
+  <title id="title">Ryan Wu — About Me Terminal</title>
+  <desc id="desc">Ryan Wu, Master of IT, QUT. Interests: AI Security, Machine Learning, Computer Vision and Network Security. Learning. Building. Exploring.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1916"/>
+      <stop offset="65%" stop-color="#0D1311"/>
+      <stop offset="100%" stop-color="#14251B"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1C3025"/>
+      <stop offset="100%" stop-color="#14221C"/>
+    </linearGradient>
+    <clipPath id="window"><rect x="0.5" y="0.5" width="759" height="325" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .cursor { animation: blink 1.2s step-end infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <g clip-path="url(#window)">
+    <rect width="760" height="326" fill="url(#background)"/>
+    <rect width="760" height="42" fill="url(#bar)"/>
+    <path d="M0 42.5H760" stroke="#294637"/>
+    <circle cx="20" cy="21" r="5.5" fill="#FF605C"/>
+    <circle cx="37" cy="21" r="5.5" fill="#FFBD44"/>
+    <circle cx="54" cy="21" r="5.5" fill="#39C85A"/>
+    <text x="740" y="26" text-anchor="end" fill="#81A38C" font-family="monospace" font-size="13">ryan@localhost — zsh</text>
+    <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="16" xml:space="preserve">
+      <text x="22" y="75"><tspan fill="#39D353" font-weight="bold">ryan@localhost</tspan><tspan fill="#719C83">:~$ </tspan><tspan fill="#D7FBE2">whoami</tspan></text>
+      <text x="22" y="98" fill="#A3D5B2">Ryan Wu | Master of IT, QUT</text>
+      <text x="22" y="137"><tspan fill="#39D353" font-weight="bold">ryan@localhost</tspan><tspan fill="#719C83">:~$ </tspan><tspan fill="#D7FBE2">cat interests.txt</tspan></text>
+      <text x="22" y="160" fill="#A3D5B2">AI Security · Machine Learning</text>
+      <text x="22" y="183" fill="#A3D5B2">Computer Vision · Network Security</text>
+      <text x="22" y="222"><tspan fill="#39D353" font-weight="bold">ryan@localhost</tspan><tspan fill="#719C83">:~$ </tspan><tspan fill="#D7FBE2">echo $STATUS</tspan></text>
+      <text x="22" y="245" fill="#A3D5B2">Learning. Building. Exploring.</text>
+      <text x="22" y="291"><tspan fill="#39D353" font-weight="bold">ryan@localhost</tspan><tspan fill="#719C83">:~$ </tspan><tspan class="cursor" fill="#39D353">█</tspan></text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="759" height="325" rx="12" fill="none" stroke="#284D38"/>
+</svg>
