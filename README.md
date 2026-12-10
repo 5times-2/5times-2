@@ -63,13 +63,11 @@ Exploring the intersection of AI and security.
 | [Contrastive Learning Backdoor Mitigation](https://github.com/5times-2/contrastive-encoder-backdoor-mitigation_qut-ifn712) | AI Security · Knowledge Distillation |
 | [Cloud-Edge Face Recognition Smart Lock](https://github.com/5times-2/cloud-edge-face-recognition-smart-lock_qut-ifn649) | IoT · BLE · MQTT · Computer Vision |
 
-## 04 / GitHub Analytics
+## 04 / Programming Languages
 
 <p align="center">
-  <img width="55%" src="https://streak-stats.demolab.com?user=5times-2&theme=github-dark-blue&hide_border=true&background=00000000&ring=2EA043&fire=2EA043&currStreakLabel=2EA043" alt="GitHub Streak" />
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=5times-2&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000" alt="Top Languages" />
-</p>
-
+  <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=5times-2&theme=github_dark" alt="Top Languages by Repository" />
+  <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=5times-2&theme=github_dark" alt="Top Languages by Commit" />
 </p>
 
 ---
