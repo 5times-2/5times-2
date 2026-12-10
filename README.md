@@ -47,20 +47,13 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/5times-2/5times-2/output/github-snake.svg" />
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/5times-2/5times-2/output/github-snake.svg" />
   </picture>
+</p>
 
 ## 01 / About Me
 
-```console
-ryan@localhost:~$ whoami
-Ryan Wu | Master of IT, QUT
-
-ryan@localhost:~$ cat interests.txt
-AI Security · Machine Learning
-Computer Vision · Network Security
-
-ryan@localhost:~$ echo $STATUS
-Learning. Building. Exploring.
-```
+<p align="center">
+  <img width="100%" src="./assets/terminal.svg" alt="About Me Terminal" />
+</p>
 
 Exploring the intersection of AI and security.
 
