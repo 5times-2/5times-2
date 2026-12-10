@@ -68,10 +68,8 @@ Exploring the intersection of AI and security.
 
 | Project | Focus |
 | :--- | :--- |
-| [Contrastive Learning Backdoor Mitigation](YOUR_PROJECT_URL_1) | AI Security · Knowledge Distillation |
-| [Cloud-Edge Face Recognition Smart Lock](YOUR_PROJECT_URL_2) | IoT · BLE · MQTT · Computer Vision |
-| [TCP SYN Flood Analysis & Mitigation](YOUR_PROJECT_URL_3) | Network Security · Wireshark · Linux |
-| [OpenCV DNN Face Detector](YOUR_PROJECT_URL_4) | Computer Vision · ONNX |
+| [Contrastive Learning Backdoor Mitigation](https://github.com/5times-2/contrastive-encoder-backdoor-mitigation_qut-ifn712) | AI Security · Knowledge Distillation |
+| [Cloud-Edge Face Recognition Smart Lock](https://github.com/5times-2/cloud-edge-face-recognition-smart-lock_qut-ifn649) | IoT · BLE · MQTT · Computer Vision |
 
 ## 04 / GitHub Analytics
 
