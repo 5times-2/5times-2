@@ -27,16 +27,6 @@
   </a>
 </p>
 
-<!-- ==================== EDUCATION ==================== -->
-
-<p align="center">
-  <a href="https://www.qut.edu.au/">
-    <img src="https://img.shields.io/badge/Master's-QUT-00407A?style=flat-square" alt="QUT" />
-  </a>
-  <a href="https://www.tku.edu.tw/">
-    <img src="https://img.shields.io/badge/Bachelor's-TKU-A51C30?style=flat-square" alt="TKU" />
-  </a>
-</p>
 
 ---
 
