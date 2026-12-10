@@ -1,6 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Ryan Wu 👋</h1>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=2EA043&center=true&vCenter=true&width=700&lines=AI+%26+Cyber+Security;Always+Learning;Eat.+Sleep.+Code.+Repeat.;It's+Not+a+Bug,+It's+a+Feature" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  Master of IT · Cyber Security & Networks
+  <br>
+  Exploring the intersection of AI and security.
+</p>
+
+<p align="center">
+  <a href="https://www.qut.edu.au/">
+    <img src="./assets/qut.png" height="20" alt="QUT" />
+  </a>
+  QUT
+  &nbsp;·&nbsp;
+  <a href="https://www.tku.edu.tw/">
+    <img src="./assets/tku.svg" height="20" alt="TKU" />
+  </a>
+  TKU
+</p>
+
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/5times-2/5times-2/output/github-snake-dark.svg" />
@@ -10,16 +32,4 @@
 
 </div>
 <!--
-**5times-2/5times-2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**5times-2/5times-2** is a ✨ _special_ ✨ repository because its README.md (this file) appears on your GitHub profile.
