@@ -12,17 +12,12 @@
 
 <!-- ==================== SOCIAL LINKS ==================== -->
 
-
-
 <p align="center">
   <a href="https://5times-2.github.io/"><img src="https://img.shields.io/badge/Portfolio-238636?style=plastic&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI0IiByeT0iMTAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjwvc3ZnPg%3D%3D" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ryan-w-a790a52a6/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://tryhackme.com/p/6plus4"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=plastic&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
   <a href="https://leetcode.com/u/5times2/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=plastic&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
-
-
-
 
 ---
 
