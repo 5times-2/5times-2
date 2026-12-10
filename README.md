@@ -23,8 +23,8 @@
   <a href="https://leetcode.com/u/5times2/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
-  <a href="https://github.com/5times-2">
-    <img src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://5times-2.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-238636?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
