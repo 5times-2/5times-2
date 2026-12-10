@@ -6,7 +6,6 @@
 </p>
 
 <!-- ==================== TYPING SVG ==================== -->
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=2EA043&center=true&vCenter=true&width=700&lines=AI+%26+Cyber+Security;Always+Learning;Eat.+Sleep.+Code.+Repeat.;It%27s+Not+a+Bug%2C+It%27s+a+Feature" alt="Typing SVG" />
 </p>
