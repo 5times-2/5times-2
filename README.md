@@ -2,7 +2,7 @@
 <!-- ==================== HEADER ==================== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:238636&height=200&section=header&text=Ryan%20Wu&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%C3%97%20CYBERSECURITY&descSize=18&descAlignY=55" alt="Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:238636&height=200&section=header&text=Ryan%20Wu&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" alt="Header" />
 </p>
 
 <!-- ==================== TYPING SVG ==================== -->
