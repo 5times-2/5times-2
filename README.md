@@ -55,8 +55,11 @@ Exploring the intersection of AI and security.
 
 ## 03 / Featured Projects
 
+## 03 / Featured Projects
+
 | Project | Focus |
 | :--- | :--- |
+| [RAG-Powered Personal Portfolio Assistant](https://github.com/5times-2/5times-2.github.io) *(In Development)* | LLM · RAG · Full-Stack AI · AI Security |
 | [Contrastive Learning Backdoor Mitigation](https://github.com/5times-2/contrastive-encoder-backdoor-mitigation_qut-ifn712) | AI Security · Knowledge Distillation |
 | [Cloud-Edge Face Recognition Smart Lock](https://github.com/5times-2/cloud-edge-face-recognition-smart-lock_qut-ifn649) | IoT · BLE · MQTT · Computer Vision |
 
