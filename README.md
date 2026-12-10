@@ -14,13 +14,13 @@
 <!-- ==================== SOCIAL LINKS ==================== -->
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/ryan-w-a790a52a6/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="YOUR_TRYHACKME_URL">
+  <a href="https://tryhackme.com/p/6plus4?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=5679285fe0e3&utm_source=copy&share_date=2026-12-10&sharerId=671a4fa1ead4513784ee5501">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
-  <a href="YOUR_LEETCODE_URL">
+  <a href="https://leetcode.com/u/5times2/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://github.com/5times-2">
